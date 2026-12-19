@@ -18,3 +18,10 @@ npm run dev
 npm run build
 npm start
 ```
+
+## Checks
+
+```bash
+npm run lint
+npm run build
+```

@@ -53,6 +53,12 @@ export function ContentPage({ page }: { page: PageContent }) {
             {section.paragraphs?.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
+            {section.notice && (
+              <div className="notice" role="note">
+                <Icon name="info" />
+                <p>{section.notice}</p>
+              </div>
+            )}
             {section.bullets &&
               (section.ordered ? (
                 <ol>

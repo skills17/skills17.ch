@@ -12,6 +12,7 @@ export type Card = {
 export type Section = {
   id: string;
   title: string;
+  notice?: string;
   paragraphs?: string[];
   bullets?: string[];
   ordered?: boolean;
@@ -36,7 +37,6 @@ export const official = {
   nationals: 'https://www.ict-berufsbildung.ch/ictskills2027',
   worldskills: 'https://worldskills.org/skills/id/127/',
   swissskills: 'https://swiss-skills.ch/',
-  email: 'mailto:ictskills@ict-berufsbildung.ch',
 };
 
 export const contactEmail = 'hello@skills17.ch';
@@ -57,7 +57,7 @@ export const pages: ContentPage[] = [
     title: 'National Championships',
     description: 'Explore the Swiss national Web Technologies championships.',
     intro: [
-      'At the national championships, web development talent from across Switzerland comes together to compete in Skill 17 — Web Technologies. Explore past events and watch the competition in action.',
+      'At the national championships, web development talent from across Switzerland comes together to compete in Skill 17 — Web Technologies.',
     ],
     sections: [
       {
@@ -116,72 +116,57 @@ export const pages: ContentPage[] = [
         id: 'what-is-skills17',
         title: 'What is Skills17?',
         paragraphs: [
-          'Web Technologies is Skill 17 at WorldSkills. It brings together the design, development, and testing skills needed to build websites and web applications that people enjoy using.',
-          'Skills17 is a place to explore the discipline, prepare for competitions in Switzerland, and develop your craft through practical challenges. From the first HTML element to a complete application, there is always something new to build.',
+          'Web Technologies is Skill number 17 at WorldSkills, EuroSkills and SwissSkills. It brings together the design, development, and testing skills needed to build websites and web applications that people enjoy using.',
+          'skills17.ch is a place to explore the skill and prepare for competitions in Switzerland.',
         ],
       },
       {
         id: 'why-skills17',
         title: 'Why Skills17?',
         paragraphs: [
-          'A competition gives your learning a purpose: take a brief, work through unfamiliar problems, and turn an idea into a working product.',
+          "Skills17 stands for more than a single competition - it's a stepping stone to a successful career in IT. The program aims to:",
         ],
         bullets: [
-          'Build confidence by solving realistic web development problems.',
-          'Practice design, frontend, backend, and database skills together.',
-          'Learn to manage your time, test your work, and explain your decisions.',
-          'Meet other apprentices who share your interest in building for the web.',
+          'Inspire Growth: By tackling real-world challenges, participants gain valuable experience in web development.',
+          'Offer Recognition: Outstanding talent is celebrated at regional, national, and international levels.',
+          'Develop Skills: Competitors enhance their expertise, creativity, and problem-solving abilities, preparing them for future success.',
         ],
       },
       {
         id: 'competition-journey',
         title: 'The Competition Journey',
+        paragraphs: [
+          'Participants progress through structured stages, each designed to identify and nurture top talent:',
+        ],
         ordered: true,
         bullets: [
-          'Regional championships: put your skills into practice alongside apprentices from your region.',
-          "National championships: qualifying competitors progress to ICTskills, Switzerland's national ICT competition.",
-          'International selection: the national process identifies and prepares a competitor for the international stage.',
-          'WorldSkills: represent Switzerland alongside talented young professionals from around the world.',
+          'Regional Championships: Apprentices compete in regional events across Switzerland, focusing on web development challenges.',
+          'National Championships: Top performers from the regional level advance to showcase their skills at a national level.',
+          'International Qualification: The best competitors from the national final are assessed, and one person is selected to represent Switzerland at WorldSkills.',
+          'WorldSkills International: The selected competitor joins the SwissSkills National Team, the joint team of all professions, and competes with top talent worldwide.',
         ],
       },
       {
         id: 'broader-framework',
         title: 'The Broader Framework',
         paragraphs: [
-          'Web Technologies sits within a wider community supporting vocational education and professional excellence.',
+          'Skills17 is connected to a larger ecosystem of competitions aimed at promoting vocational excellence:',
         ],
-        cards: [
-          {
-            title: 'ICT-Berufsbildung Schweiz',
-            description: 'Swiss ICT vocational championships',
-            href: official.organisation,
-            icon: 'graduation',
-          },
-          {
-            title: 'SwissSkills',
-            description: 'Swiss vocational talent and the National Team',
-            href: official.swissskills,
-            icon: 'trophy',
-          },
-          {
-            title: 'WorldSkills',
-            description: 'The international Web Technologies discipline',
-            href: official.worldskills,
-            icon: 'globe',
-          },
+        bullets: [
+          'ICT-Berufsbildung Schweiz: The national association for IT vocational education, organizing the regional championships under ICTskills.',
+          'ICTskills: The umbrella for the IT vocational championships in Switzerland. Web Technologies is one discipline next to others such as cybersecurity, cloud computing and software solutions for business.',
+          'SwissSkills: The large central event for many professions, which also runs the National Team for WorldSkills.',
+          'WorldSkills: A global competition bringing together young professionals from over 80 countries to compete in their chosen fields.',
         ],
       },
       {
         id: 'how-competitions-work',
         title: 'How Competitions Work',
-        paragraphs: [
-          'Competitors work independently on practical assignments. A brief describes the expected behavior, design, and technical requirements; a marking scheme explains how the work is assessed.',
-        ],
+        paragraphs: ['Competitors work independently on practical assignments.'],
         bullets: [
           'Read the assignment and identify the features with the greatest value.',
           'Implement functional, accessible, and maintainable solutions.',
           'Check your work against the requirements and run the supplied tests.',
-          'Use the official information for your event to confirm eligibility, permitted tools, and submission rules.',
         ],
       },
     ],
@@ -191,41 +176,6 @@ export const pages: ContentPage[] = [
     title: 'Contact',
     description: 'Contact the Skills17 team at hello@skills17.ch and connect with us on GitHub.',
     sections: [
-      {
-        id: 'get-in-touch',
-        title: 'Get In Touch',
-        paragraphs: [
-          'Interested in taking part, helping an apprentice prepare, or learning more about Web Technologies? Get in touch with the Skills17 team.',
-          'For competition and registration enquiries, contact ictskills@ict-berufsbildung.ch.',
-        ],
-        cards: [
-          {
-            title: 'Email Skills17',
-            description: contactEmail,
-            href: `mailto:${contactEmail}`,
-            icon: 'mail',
-          },
-          {
-            title: 'Email ICTskills',
-            description: 'ictskills@ict-berufsbildung.ch',
-            href: official.email,
-            icon: 'mail',
-          },
-        ],
-      },
-      {
-        id: 'meet-the-team',
-        title: 'Meet the Team',
-        paragraphs: ['Meet the Skills17 team on GitHub.'],
-        cardSeparatorAfter: 2,
-        cards: teamMembers.map((member) => ({
-          title: member.name,
-          description: `@${member.username}`,
-          href: `https://github.com/${member.username}`,
-          avatar: member.avatar,
-          roles: member.roles ?? ['Expert'],
-        })),
-      },
       {
         id: 'competition-team',
         title: 'Your Competition Contacts',
@@ -247,6 +197,40 @@ export const pages: ContentPage[] = [
           },
         ],
       },
+      {
+        id: 'get-in-touch',
+        title: 'Get In Touch With Skills17',
+        paragraphs: [
+          'Contact the Skills17 team with questions about Web Technologies or getting involved in the competition.',
+        ],
+        cards: [
+          {
+            title: 'Email Skills17',
+            description: contactEmail,
+            href: `mailto:${contactEmail}`,
+            icon: 'mail',
+          },
+          {
+            title: 'Skills17 on GitHub',
+            description: 'Explore our projects and repositories',
+            href: 'https://github.com/skills17',
+            icon: 'code',
+          },
+        ],
+      },
+      {
+        id: 'meet-the-team',
+        title: 'Meet the Team',
+        paragraphs: ['Meet the Skills17 team on GitHub.'],
+        cardSeparatorAfter: 2,
+        cards: teamMembers.map((member) => ({
+          title: member.name,
+          description: `@${member.username}`,
+          href: `https://github.com/${member.username}`,
+          avatar: member.avatar,
+          roles: member.roles ?? ['Expert'],
+        })),
+      },
     ],
   },
   {
@@ -256,7 +240,7 @@ export const pages: ContentPage[] = [
     intro: [
       'The regional championships are a chance to put your web development skills to the test. Work through practical assignments, meet other ICT apprentices, and discover how much you can build under competition conditions.',
       'You will draw on the foundations of the web: HTML, CSS, JavaScript, and problem solving. Preparation is an opportunity to connect what you learn at school and at work with a concrete challenge.',
-      "Regional results can lead to the national ICTskills championships and, through the selection process, to WorldSkills. Check the organiser's information for the eligibility and qualification rules for your event.",
+      'Regional results can lead to the national ICTskills championships and, through the selection process, to WorldSkills.',
     ],
     sections: [
       {
@@ -288,17 +272,7 @@ export const pages: ContentPage[] = [
     intro: [
       'Explore the regional championships. Before taking part, read the official information for your event and confirm the location, equipment, rules, and registration deadline with your organiser.',
     ],
-    sections: [
-      { id: 'championships', title: 'Regional Championships', cards: competitionCards },
-      {
-        id: 'preparation',
-        title: 'Preparing to Compete',
-        paragraphs: [
-          'The training section covers web development foundations and practical exercises you can use independently of a specific competition year.',
-        ],
-        cards: [{ title: 'Explore Training', href: training, icon: 'book' }],
-      },
-    ],
+    sections: [{ id: 'championships', title: 'Regional Championships', cards: competitionCards }],
   },
   {
     href: training,
@@ -329,16 +303,6 @@ export const pages: ContentPage[] = [
           },
         ],
       },
-      {
-        id: 'make-a-plan',
-        title: 'Make a Training Plan',
-        bullets: [
-          'Start with HTML, CSS, and JavaScript before adding a framework.',
-          'Choose a task, set a time limit, and work from its written requirements.',
-          'Keep notes on the problems you encounter and revisit them later.',
-          'Leave time for accessibility checks, testing, and reading unfamiliar code.',
-        ],
-      },
     ],
   },
   {
@@ -346,7 +310,7 @@ export const pages: ContentPage[] = [
     title: 'Web Academy',
     description: 'Build your foundations with free web development resources.',
     intro: [
-      'You do not need a paid account to start preparing. A browser, an editor, and a local development environment are enough for the exercises on this site. These independent learning resources can help you fill gaps as you go.',
+      'A browser, an editor, and a local development environment are enough to prepare and take part. These independent learning resources can help you fill gaps as you go.',
     ],
     sections: [
       {
@@ -381,12 +345,14 @@ export const pages: ContentPage[] = [
           'Use a modern browser and become familiar with its developer tools.',
           'Install the Node.js version required by the project you are working on.',
           'Use Git to record small, meaningful changes.',
-          'For backend exercises, set up PHP or Node.js and a local SQL database.',
+          'For backend exercises, set up PHP or Node.js with a local MariaDB database, using Docker to run MariaDB.',
         ],
       },
       {
         id: 'what-to-learn',
         title: 'What to Focus On',
+        notice:
+          'Frontend frameworks such as React, Angular, and Vue are not used in regional or national competitions. Focus on plain HTML, CSS, and JavaScript. PHP backends are frameworkless; Node.js backends use Express.js. We provide a basic framework covering the essentials for the competition tasks.',
         bullets: [
           'Semantic HTML, accessible forms, and document structure.',
           'CSS layout, responsive design, and useful interaction states.',
@@ -401,51 +367,19 @@ export const pages: ContentPage[] = [
   {
     href: `${training}/practice-competition`,
     title: 'Practice Competition',
-    description: 'A timed practice project to bring your Web Technologies skills together.',
+    description: 'Prepare for the regional championships with practice challenges on the competition platform.',
     notice:
       'This is a self-guided practice format. It does not reproduce an official championship or determine competition eligibility.',
     intro: [
-      'Give yourself three uninterrupted hours to build a small workshop booking application. Treat the brief as a client request: prioritise a working core, test what you deliver, and keep track of your time.',
+      'To help you prepare for the regional championships, we offer a practice competition that simulates the experience of the actual event. This practice event runs on the actual competition platform and includes a set of challenges used in earlier regional championships.',
     ],
     sections: [
       {
-        id: 'the-brief',
-        title: 'The Brief',
+        id: 'coming-soon',
+        title: 'Coming Soon',
         paragraphs: [
-          'A community learning centre needs a website where visitors can browse workshops and book a place. Build a responsive catalogue, a workshop detail page, and a registration form backed by a small API and database.',
+          'The practice competition is available in late December 2026 / January 2027. Onboarding instructions will be published here at that time.',
         ],
-        bullets: [
-          'Display a title, topic, date, and available places for each workshop.',
-          "Let visitors search the catalogue and open a workshop's details.",
-          'Validate a name and email address before creating a booking.',
-          'Show helpful loading, error, empty, and success states.',
-        ],
-      },
-      {
-        id: 'suggested-timing',
-        title: 'Suggested Timing',
-        ordered: true,
-        bullets: [
-          'First 15 minutes: read the brief, plan the data, and set up the project.',
-          'Next 45 minutes: implement the catalogue and responsive layout.',
-          'Next 60 minutes: connect the API, database, and booking flow.',
-          'Next 40 minutes: add validation, accessibility, and error handling.',
-          'Final 20 minutes: test the main journeys and document the result.',
-        ],
-      },
-      {
-        id: 'self-assessment',
-        title: 'Self-Assessment',
-        bullets: [
-          'Functionality — 40 points: browsing, searching, and booking work correctly.',
-          'Interface — 20 points: the layout is consistent and works at different widths.',
-          'Data and validation — 20 points: the API validates input and stores valid bookings.',
-          'Accessibility and testing — 20 points: keyboard access, clear feedback, and meaningful tests.',
-        ],
-        paragraphs: [
-          'Review the result honestly. A smaller, complete solution is a useful foundation for the next attempt. Pick your weakest area and practise it separately before repeating the project.',
-        ],
-        cards: [{ title: 'Review Learning Resources', href: `${training}/web-academy`, icon: 'book' }],
       },
     ],
   },
@@ -500,8 +434,15 @@ export const pages: ContentPage[] = [
       {
         id: 'web-technologies',
         title: 'Web Technologies',
-        paragraphs: ['The published Skill 17 regional format uses the following stack. Frameworks are not permitted.'],
-        bullets: ['Frontend: HTML, CSS, and JavaScript.', 'Backend: Node.js or PHP.', 'Database: MySQL.'],
+        paragraphs: [
+          'The Skill 17 regional format uses the following stack. Frontend frameworks are not used. PHP backends are frameworkless; Node.js backends use Express.js.',
+          'We provide a basic framework covering the essentials for the competition tasks.',
+        ],
+        bullets: [
+          'Frontend: HTML, CSS, and JavaScript.',
+          'Backend: Node.js with Express.js, or frameworkless PHP.',
+          'Database: MariaDB.',
+        ],
         cards: [
           {
             title: 'Official Skill 17 Format',
@@ -515,7 +456,7 @@ export const pages: ContentPage[] = [
         id: 'training-materials',
         title: 'Training Materials',
         paragraphs: [
-          'Use the Web Academy resources to strengthen your foundations, then try the timed practice project. Practise writing plain HTML, CSS, and JavaScript, connecting a backend to MySQL, debugging, and testing without AI assistance.',
+          'Use the Web Academy resources to strengthen your foundations, then try the timed practice project. Practise writing plain HTML, CSS, and JavaScript, connecting a backend to MariaDB, debugging, and testing without AI assistance.',
           "These learning resources are available directly on this site. Check your organiser's instructions for any additional competition-specific materials or access requirements.",
         ],
         cards: [
@@ -530,7 +471,7 @@ export const pages: ContentPage[] = [
         paragraphs: ['Bring your own laptop. Web Technologies runs locally, so a browser alone is not enough.'],
         bullets: [
           'A modern browser and an editor with AI features disabled.',
-          'A working local setup for Node.js or PHP and MySQL.',
+          'A working local setup for Node.js or PHP and MariaDB.',
           'An email address for competition access and communication.',
           'Eligibility through an ICT apprenticeship; confirm any questions with your regional organiser.',
           "Follow the event's technical setup instructions and verify your environment before competition day.",

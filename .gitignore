@@ -8,6 +8,7 @@
 # node
 node_modules
 npm-debug.log*
+*.tsbuildinfo
 
 # project
 .next

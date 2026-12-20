@@ -6,9 +6,9 @@ import { ThemeSwitcher } from '../components/theme-switcher';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: { default: 'Skills17 — Web Technologies', template: '%s — Skills17' },
+  title: { default: 'Skills17 — Web Technologies in Switzerland', template: '%s — Skills17' },
   description:
-    'Discover Web Technologies, Skill 17 at SwissSkills and WorldSkills. Explore regional competitions, learning resources, and hands-on practice tasks.',
+    'Discover Web Technologies competitions in Switzerland, from regional championships to SwissSkills and WorldSkills. Find learning resources and hands-on practice tasks.',
 };
 
 const themeScript = `(function(){var t='system';try{var s=localStorage.getItem('skills17-theme');if(s==='light'||s==='dark'||s==='system')t=s;}catch(e){}document.documentElement.dataset.theme=t;})();`;

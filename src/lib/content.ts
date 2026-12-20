@@ -14,6 +14,7 @@ export type Section = {
   title: string;
   notice?: string;
   paragraphs?: string[];
+  closingNote?: string;
   bullets?: string[];
   ordered?: boolean;
   cards?: Card[];
@@ -537,7 +538,8 @@ export const pages: ContentPage[] = [
     title: 'Regional Championships 2027',
     description:
       'Rules, AI policy, web technologies, training, and participation requirements for the 2027 regional championships.',
-    notice: 'AI assistance is forbidden throughout the competition. Any use results in disqualification.',
+    notice:
+      'An AI-generated summary simply appearing in your Google search results is not grounds for disqualification. Deliberately using AI to solve competition tasks is prohibited.',
     intro: [
       'Compete in Web Technologies — Skill 17 — at the ICT regional championships from 13 to 20 March 2027. Your regional organiser confirms the venue and exact date; ICT-Berufsbildung Schweiz publishes registration details.',
     ],
@@ -548,7 +550,7 @@ export const pages: ContentPage[] = [
         bullets: [
           'Three hours, with independent tasks and some connected requirements.',
           'Individual competition in English, covering frontend, backend, and database work.',
-          'Documentation, tutorials, and ordinary web searches are allowed; AI output is not.',
+          'Documentation, tutorials, and ordinary web searches are allowed, including Google results that display AI-generated summaries. Deliberately using AI to solve competition tasks is prohibited.',
           'No messaging, collaboration, or outside assistance.',
           'Competition materials remain confidential, including after the event.',
           'Run solutions locally and submit results through the competition platform.',
@@ -558,15 +560,18 @@ export const pages: ContentPage[] = [
         id: 'ai-policy',
         title: 'AI Policy',
         paragraphs: [
-          'AI assistance of any kind is prohibited, however briefly used. Violations cause disqualification.',
-          'Supervisors monitor use and may run technical checks. Disable AI integrations before competing. Prohibited tools include:',
+          'AI assistance was allowed at Regionals 2026. For Regionals 2027, the rules have changed: the competition assesses your own web development and problem-solving skills, so you must develop solutions without AI assistance.',
+          'Deliberately using AI assistance to solve competition tasks is prohibited and results in disqualification.',
+          'You will not be disqualified just because an AI-generated summary appears in your Google search results. You do not need to prevent these summaries from appearing. Actively engaging with AI features to solve competition tasks, such as prompting or using follow-up questions to generate solution code, does lead to disqualification.',
+          'Supervisors monitor use and may run technical checks. Disable AI integrations in your development tools before competing. Prohibited uses include:',
         ],
         bullets: [
           'Chatbots: ChatGPT, Claude, Gemini, Copilot, and similar services.',
           'AI completion or generation inside editors, browsers, and development tools.',
           'Agents operating your terminal, repository, browser, or competition account, including through MCP.',
-          'AI-generated search summaries or answers embedded in documentation.',
+          'Actively using AI features in search engines or documentation to solve competition tasks, including generating solution code.',
         ],
+        closingNote: 'We use undisclosed mechanisms to assess whether submitted work is AI-generated.',
       },
       {
         id: 'how-it-works',

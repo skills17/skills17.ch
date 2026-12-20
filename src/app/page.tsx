@@ -6,14 +6,14 @@ import { official } from '../lib/content';
 export default function HomePage() {
   return (
     <main id="content" className="home-page" tabIndex={-1}>
-      <h1>Skills17 — Where the Web Meets Talent</h1>
+      <h1>Skills17 — Where Swiss Web Talent Grows</h1>
       <p className="home-welcome">
-        <span aria-hidden="true">👋</span> Welcome to a home for the next generation of web talent!
+        <span aria-hidden="true">👋</span> Welcome to a home for Switzerland&apos;s next generation of web talent!
       </p>
       <p>
-        Great ideas deserve great websites. Skills17 is your starting point for Web Technologies, Skill 17 at
-        SwissSkills and WorldSkills. Discover the craft of building for the web, from thoughtful interfaces to the code
-        that makes them work.
+        Great ideas deserve great websites. Skills17 is your starting point for Web Technologies competitions in
+        Switzerland, from regional championships to SwissSkills and representing Switzerland at WorldSkills. Discover
+        the craft of building for the web, from thoughtful interfaces to the code that makes them work.
       </p>
       <p>
         Whether you&apos;re an apprentice ready to compete, a teacher supporting your students, or simply curious about
@@ -34,7 +34,7 @@ export default function HomePage() {
       <section aria-labelledby="competition-network">
         <h2 id="competition-network">The Competition Network</h2>
         <div className="organisation-grid">
-          <a className="organisation-card" href={official.organisation}>
+          <a className="organisation-card" href={official.organisation} target="_blank" rel="noopener noreferrer">
             <div className="organisation-art">
               <Image
                 src="/images/ict-berufsbildung.webp"
@@ -50,7 +50,7 @@ export default function HomePage() {
             </div>
             <Icon name="external" />
           </a>
-          <a className="organisation-card" href={official.worldskills}>
+          <a className="organisation-card" href={official.worldskills} target="_blank" rel="noopener noreferrer">
             <div className="organisation-art worldskills-art">
               <Image src="/images/worldskills.png" alt="WorldSkills" width={3018} height={1994} />
             </div>
@@ -60,7 +60,7 @@ export default function HomePage() {
             </div>
             <Icon name="external" />
           </a>
-          <a className="organisation-card" href={official.swissskills}>
+          <a className="organisation-card" href={official.swissskills} target="_blank" rel="noopener noreferrer">
             <div className="organisation-art">
               <Image src="/images/swissskills.webp" alt="SwissSkills" width={800} height={800} />
             </div>

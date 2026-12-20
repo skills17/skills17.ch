@@ -92,6 +92,7 @@ export function ContentPage({ page }: { page: PageContent }) {
               />
             )}
             {section.cards && <LinkCards cards={section.cards} separatorAfter={section.cardSeparatorAfter} />}
+            {section.closingNote && <p role="note">{section.closingNote}</p>}
           </section>
         ))}
         {isCompetitionPage && (

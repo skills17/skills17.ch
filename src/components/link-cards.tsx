@@ -9,6 +9,7 @@ export function LinkCards({ cards, separatorAfter }: { cards: Card[]; separatorA
     <div className="card-grid">
       {cards.map((card, index) => {
         const external = !card.href.startsWith('/');
+        const opensNewTab = /^(https?:)?\/\//i.test(card.href);
         const content = (
           <>
             {card.avatar ? (
@@ -31,7 +32,12 @@ export function LinkCards({ cards, separatorAfter }: { cards: Card[]; separatorA
         return (
           <Fragment key={card.href}>
             {external ? (
-              <a className="link-card" href={card.href}>
+              <a
+                className="link-card"
+                href={card.href}
+                target={opensNewTab ? '_blank' : undefined}
+                rel={opensNewTab ? 'noopener noreferrer' : undefined}
+              >
                 {content}
               </a>
             ) : (

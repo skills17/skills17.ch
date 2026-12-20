@@ -326,29 +326,11 @@ main:focus {
   mix-blend-mode: multiply;
 }
 .worldskills-art {
-  flex-direction: column;
-  color: #153c79;
-  gap: 4px;
-  background: linear-gradient(145deg, #f3f5f8, #e9eef6);
+  background: #fff;
 }
-.worldskills-art > .icon {
-  width: 62px;
-  height: 62px;
-  stroke-width: 1.1;
-  color: #347bd5;
-  margin-bottom: 8px;
-}
-.worldskills-art > span {
-  font-size: clamp(20px, 2.4vw, 31px);
-  font-weight: 750;
-  letter-spacing: -1px;
-  line-height: 1.3;
-}
-.worldskills-art small {
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 1.8px;
-  color: #526785;
+.worldskills-art img {
+  width: 80%;
+  mix-blend-mode: normal;
 }
 .organisation-copy {
   padding: 20px 16px 18px;
@@ -899,17 +881,6 @@ code {
   .organisation-copy span {
     font-size: 12px;
   }
-  .worldskills-art > .icon {
-    width: 45px;
-    height: 45px;
-  }
-  .worldskills-art > span {
-    font-size: 21px;
-  }
-  .worldskills-art small {
-    font-size: 9px;
-    letter-spacing: 0.8px;
-  }
   .page-frame,
   .page-frame:not(.with-sidebar) {
     display: block;
@@ -972,17 +943,6 @@ code {
   }
   .organisation-copy span {
     font-size: 13px;
-  }
-  .worldskills-art > .icon {
-    width: 36px;
-    height: 36px;
-    margin-bottom: 3px;
-  }
-  .worldskills-art > span {
-    font-size: 19px;
-  }
-  .worldskills-art small {
-    font-size: 8px;
   }
   .card-arrow {
     opacity: 0.6;

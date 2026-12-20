@@ -51,6 +51,89 @@ const competitionCards: Card[] = [
   },
 ];
 
+const pastNationals: { year: number; summary: string; source: string }[] = [
+  {
+    year: 2025,
+    summary: 'William Wigginton won Web Technologies, ahead of Kimi Löffel and Lukas Meier.',
+    source: 'https://www.ict-berufsbildung.ch/grundbildung/berufsmeisterschaft/hall-of-fame',
+  },
+  {
+    year: 2023,
+    summary:
+      'ICTskills2023 took place at SIX ConventionPoint in Zurich on 21–22 September. William Wigginton won Web Technologies.',
+    source:
+      'https://www.liip.ch/media/pages/press/die-besten-ict-nachwuchstalente-der-schweiz-gekurt/dfafc4545d-1706530959/die-besten-ict-nachwuchstalente-der-schweiz-gekurt.pdf',
+  },
+  {
+    year: 2022,
+    summary: 'Lars Peder won Web Technologies at SwissSkills in Bern.',
+    source: 'https://www.ict-berufsbildung.ch/grundbildung/berufsmeisterschaft/hall-of-fame',
+  },
+  {
+    year: 2020,
+    summary:
+      'Held at gibb in Bern. Tom Diggelmann won Web Technologies, ahead of Pascal Luginbühl and Marcel Luchsinger.',
+    source: 'https://www.it-markt.ch/news/2020-09-14/das-sind-die-sieger-der-ict-skills-2020',
+  },
+  {
+    year: 2018,
+    summary: 'Nicolas Ettlin won the national title at SwissSkills in Bern.',
+    source: 'https://www.ge.ch/actualite/aux-swissskills-2018-apprentis-genevois-gagnent-17-09-2018',
+  },
+  {
+    year: 2017,
+    summary: 'Held during the Informatiktage in Zurich on 16–17 June. Michael Teuscher earned bronze in Web Design.',
+    source: 'https://seftigen.ch/wp-content/uploads/2023/02/dorfzytig2017-2-web.pdf#page=28',
+  },
+  {
+    year: 2016,
+    summary: 'Held at Zurich main station. Kim Jeker won Web Design, ahead of Emil von Wattenwyl and Clark Winkelmann.',
+    source:
+      'https://www.itmagazine.ch/artikel/63046/Gewinner_der_Berufsmeisterschaften_ICTskills_2016_ausgezeichnet.html',
+  },
+  {
+    year: 2015,
+    summary:
+      'ICTskills took place at Zurich main station on 8–10 September, with Web Design listed among the competitions.',
+    source: 'https://de.gudel.com/unternehmen/news-presse/Lernende%20bauen%20Roboter_n27',
+  },
+  {
+    year: 2014,
+    summary: 'Cyril Wanner won Web Design at SwissSkills Bern, ahead of Clark Winkelmann and Stefan Lehmann.',
+    source: 'https://ictk.ch/inhalt/swiss-skills-bern-die-besten-informatikerinnen-und-mediamatikerinnen-der-schweiz',
+  },
+  {
+    year: 2013,
+    summary: 'Julian Wachholz won Webdesign, ahead of Lea Fritschi and Adrian Liechti.',
+    source: 'https://www.itmagazine.ch/artikel/54817/Seien_Sie_stolz.html',
+  },
+  {
+    year: 2012,
+    summary: 'Held at IBM Zurich on 4–7 September. Daniel Puglisi won Webdesign.',
+    source: 'https://swiss-skills.ch/documents/Results/SwissSkills/SwissSkillsChampionships_2012.pdf',
+  },
+  {
+    year: 2011,
+    summary: 'Daniel Puglisi won Web Design, ahead of Johan Chavaillaz and Stephan Langenegger.',
+    source: 'https://doczz.net/doc/5948242/schweizermeisterschaften-der-informatikberufe-2011',
+  },
+  {
+    year: 2010,
+    summary: 'Held at the Basel careers fair on 13–16 October. Sebastian Häni won Webdesign.',
+    source: 'https://swiss-skills.ch/documents/Results/SwissSkills/SwissSkillsChampionships_2010.pdf',
+  },
+  {
+    year: 2008,
+    summary: 'Held in Biel. Patrick Zahnd won Web Design, ahead of Andreas Butti and Fabian Vogler.',
+    source: 'https://www.itreseller.ch/Artikel/59107/Schweizer_IT-Champions_gekuert.html',
+  },
+  {
+    year: 2006,
+    summary: 'Webdesign was part of the national championships at the Zurich careers fair on 21–25 November.',
+    source: 'https://www.itreseller.ch/Artikel/54002/Meisterhafte_Informatiker_in_Zuerich.html',
+  },
+];
+
 export const pages: ContentPage[] = [
   {
     href: '/nationals',
@@ -65,9 +148,15 @@ export const pages: ContentPage[] = [
         title: 'Competitions',
         cards: [
           {
-            title: 'Nationals 2020',
-            description: 'ICTskills2020 and the Speed Challenge livestream',
-            href: '/nationals/2020',
+            title: 'Nationals 2027',
+            description: 'SwissSkills 2027 in Bern and regional qualification',
+            href: '/nationals/2027',
+            icon: 'trophy',
+          },
+          {
+            title: 'Past Nationals',
+            description: 'Past championships, results, and the 2020 Speed Challenge livestream',
+            href: '/nationals/past',
             icon: 'trophy',
           },
         ],
@@ -75,36 +164,96 @@ export const pages: ContentPage[] = [
     ],
   },
   {
-    href: '/nationals/2020',
-    title: 'National Championships 2020',
-    description: 'Revisit ICTskills2020 in Web Technologies and watch the original Speed Challenge livestream.',
+    href: '/nationals/2027',
+    title: 'National Championships 2027',
+    description:
+      'SwissSkills 2027 takes place in Bern from 14 to 18 September 2027. Qualify for Web Technologies through Regionals 2026 or 2027.',
     intro: [
-      'The Swiss Web Technologies championship took place on 12 September 2020. A field of 23 competitors tackled web development assignments across seven hours of competition.',
+      'The national Web Technologies championship is part of SwissSkills 2027, taking place in Bern from 14 to 18 September 2027.',
     ],
     sections: [
       {
-        id: 'speed-challenge',
-        title: 'The Speed Challenge',
-        paragraphs: [
-          'One part of the championship was a one-hour race through short tasks covering different areas of web development. Each completed task earned points; competitors aimed to finish every task or collect the highest score before time ran out.',
-          'The Speed Challenge was streamed with German and French commentary. The broadcast began at 13:45 with an introduction to the tasks, ahead of the challenge at 14:00.',
+        id: 'official-information',
+        title: 'Official Information',
+        paragraphs: ['For event details and visitor information, visit the official SwissSkills 2027 website.'],
+        cards: [
+          {
+            title: 'SwissSkills 2027',
+            description: '14–18 September 2027 · Bern',
+            href: 'https://swiss-skills2027.ch/de',
+            icon: 'external',
+          },
         ],
       },
       {
-        id: 'livestream',
-        title: 'Watch the Livestream',
-        paragraphs: ['Watch the original ICTskills2020 Speed Challenge broadcast below.'],
-        video: { id: '_vjdncngPis', title: 'ICTskills2020 — Web Technologies — Speed Challenge livestream' },
+        id: 'qualification',
+        title: 'Qualification',
+        paragraphs: [
+          'The regional championships in 2026 and 2027 are the qualifiers for Nationals 2027 in Web Technologies.',
+        ],
         cards: [
           {
-            title: 'Watch on YouTube',
-            description: 'Open the original livestream recording',
-            href: 'https://www.youtube.com/watch?v=_vjdncngPis',
+            title: 'Regionals 2027',
+            description: 'Competition information and preparation',
+            href: '/regionals/competitions/2027',
+            icon: 'trophy',
+          },
+          {
+            title: 'Regionals 2026',
+            description: 'Official information and results from ICT-Berufsbildung Schweiz',
+            href: 'https://www.ict-berufsbildung.ch/ict-regiomeisterschaften-2026',
             icon: 'external',
           },
         ],
       },
     ],
+  },
+  {
+    href: '/nationals/past',
+    title: 'Past Nationals',
+    description:
+      'Explore past Swiss national championships in Web Technologies, Web Design and Development, and Web Design.',
+    intro: [
+      'Explore the history of the Swiss national Web Technologies championships. Earlier editions used the names Web Design or Web Design and Development.',
+      'This archive lists the editions we have verified so far. Research into earlier editions and missing years is ongoing; a missing year does not mean no competition took place.',
+    ],
+    sections: pastNationals.map(({ year, summary, source }) => ({
+      id: `nationals-${year}`,
+      title: `Nationals ${year}`,
+      paragraphs: [
+        summary,
+        ...(year === 2020
+          ? [
+              'The Swiss Web Technologies championship took place on 12 September 2020. A field of 23 competitors tackled web development assignments across seven hours of competition.',
+              'One part of the championship was a one-hour race through short tasks covering different areas of web development. Each completed task earned points; competitors aimed to finish every task or collect the highest score before time ran out.',
+              'The Speed Challenge was streamed with German and French commentary. The broadcast began at 13:45 with an introduction to the tasks, ahead of the challenge at 14:00.',
+              'Watch the original ICTskills2020 Speed Challenge broadcast below.',
+            ]
+          : []),
+      ],
+      video:
+        year === 2020
+          ? { id: '_vjdncngPis', title: 'ICTskills2020 — Web Technologies — Speed Challenge livestream' }
+          : undefined,
+      cards: [
+        ...(year === 2020
+          ? [
+              {
+                title: 'Watch on YouTube',
+                description: 'Open the original livestream recording',
+                href: 'https://www.youtube.com/watch?v=_vjdncngPis',
+                icon: 'external',
+              },
+            ]
+          : []),
+        {
+          title: `Source: Nationals ${year}`,
+          description: 'Results or contemporary coverage',
+          href: source,
+          icon: 'external',
+        },
+      ],
+    })),
   },
   {
     href: '/about',

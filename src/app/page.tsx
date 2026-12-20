@@ -52,9 +52,7 @@ export default function HomePage() {
           </a>
           <a className="organisation-card" href={official.worldskills}>
             <div className="organisation-art worldskills-art">
-              <Icon name="globe" />
-              <span>WorldSkills</span>
-              <small>Web Technologies</small>
+              <Image src="/images/worldskills.png" alt="WorldSkills" width={3018} height={1994} />
             </div>
             <div className="organisation-copy">
               <strong>WorldSkills</strong>

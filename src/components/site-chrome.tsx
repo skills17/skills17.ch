@@ -32,7 +32,13 @@ const navigation: NavItem[] = [
   {
     href: '/nationals',
     title: 'Nationals',
-    children: [{ href: '/nationals/2020', title: 'Nationals 2020' }],
+    children: [
+      { href: '/nationals/2027', title: 'Nationals 2027' },
+      {
+        href: '/nationals/past',
+        title: 'Past Nationals',
+      },
+    ],
   },
   { href: '/contact', title: 'Contact' },
 ];

@@ -538,8 +538,6 @@ export const pages: ContentPage[] = [
     title: 'Regional Championships 2027',
     description:
       'Rules, AI policy, web technologies, training, and participation requirements for the 2027 regional championships.',
-    notice:
-      'An AI-generated summary simply appearing in your Google search results is not grounds for disqualification. Deliberately using AI to solve competition tasks is prohibited.',
     intro: [
       'Compete in Web Technologies — Skill 17 — at the ICT regional championships from 13 to 20 March 2027. Your regional organiser confirms the venue and exact date; ICT-Berufsbildung Schweiz publishes registration details.',
     ],
